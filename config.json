@@ -1,0 +1,73 @@
+{
+  "app_name": "BIBLIOTEKARZ V2",
+  "version": "1.0.0",
+  "author": "Audio Library Manager Team",
+  "description": "Zaawansowany menedżer bibliotek audio dla macOS",
+  
+  "window": {
+    "title": "BIBLIOTEKARZ V2 - Audio Library Manager",
+    "min_width": 1200,
+    "min_height": 800,
+    "default_width": 1400,
+    "default_height": 900
+  },
+  
+  "audio": {
+    "supported_formats": [
+      ".mp3", ".wav", ".flac", ".aac", ".m4a", 
+      ".ogg", ".wma", ".aiff", ".au", ".m4p"
+    ],
+    "default_volume": 70,
+    "auto_play": true,
+    "crossfade_duration": 2.0
+  },
+  
+  "scanning": {
+    "max_depth": 10,
+    "skip_hidden_files": true,
+    "skip_system_files": true,
+    "auto_refresh_interval": 300
+  },
+  
+  "ui": {
+    "theme": "system",
+    "font_family": "SF Pro Display",
+    "font_size": 12,
+    "show_album_art": true,
+    "waveform_color": "#0096FF",
+    "position_color": "#FFFF00"
+  },
+  
+  "pro_tools": {
+    "use_applescript": true,
+    "copy_to_clipboard": true,
+    "show_notifications": true
+  },
+  
+  "shortcuts": {
+    "play_pause": "Space",
+    "next_track": "Right",
+    "previous_track": "Left",
+    "volume_up": "Up",
+    "volume_down": "Down",
+    "send_to_pro_tools": "Cmd+Shift+S",
+    "import_folders": "Cmd+O",
+    "new_playlist": "Cmd+N",
+    "search": "Cmd+F"
+  },
+  
+  "drag_and_drop": {
+    "enabled": true,
+    "mime_types": ["text/uri-list"],
+    "drag_mode": "drag_only",
+    "target_applications": ["Pro Tools"]
+  },
+
+  "paths": {
+    "library_file": "audio_library.json",
+    "playlists_file": "playlists.json",
+    "settings_file": "settings.json",
+    "cache_dir": ".cache",
+    "logs_dir": "logs"
+  }
+}

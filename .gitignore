@@ -1,0 +1,64 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+*_MACOSX
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dylib
+.venv/
+venv/
+env/
+.eggs/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE / edytory
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Budowanie aplikacji (PyInstaller)
+build/
+dist/
+intel_build/
+*.pyz
+
+# Skrypty testowe / diagnostyczne (jednorazowe)
+debug_*.py
+test_*.py
+auto_test_*.py
+*.bak
+debug_log.txt
+
+# Dane użytkownika (generowane automatycznie przy pracy z programem)
+audio_library.json
+playlists.json
+imported_folders.json
+settings.json
+.cache/
+logs/
+*.log
+
+# Pliki audio (biblioteka i pliki testowe)
+PLIKI AUDIO/
+test*.wav
+test*.mp3
+
+# Zewnętrzny SDK Pro Tools (duże pliki, nie nasz kod)
+PTSL_SDK_CPP*/
+
+# Pliki tymczasowe
+*.tmp
+*.temp
