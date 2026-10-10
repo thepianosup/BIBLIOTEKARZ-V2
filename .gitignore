@@ -1,11 +1,27 @@
-# macOS
+# ============================================================================
+# .gitignore — BIBLIOTEKARZ V2
+# ----------------------------------------------------------------------------
+# Pliki i foldery, które NIE trafiają do repozytorium na GitHubie.
+#
+# UWAGA: wszystko, co jest tutaj wykluczone, NIE będzie częścią backupu.
+# Jeśli chcesz zachować któryś z tych plików (np. playlists.json),
+# skopiuj go w inne miejsce PRZED usunięciem projektu z dysku.
+# Szczegóły w README.md, sekcja "Backup na GitHub".
+# ============================================================================
+
+# --- macOS ---
 .DS_Store
 .AppleDouble
 .LSOverride
 ._*
 *_MACOSX
+.Trashes
+.Spotlight-V100
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
 
-# Python
+# --- Python / środowisko wirtualne ---
 __pycache__/
 *.py[cod]
 *$py.class
@@ -22,43 +38,49 @@ env/
 .coverage
 htmlcov/
 
-# IDE / edytory
+# --- IDE / edytory ---
 .idea/
 .vscode/
 *.swp
 *.swo
 *~
 
-# Budowanie aplikacji (PyInstaller)
+# --- Wyniki budowania aplikacji (PyInstaller / DMG) ---
 build/
 dist/
 intel_build/
 *.pyz
+*.dmg
 
-# Skrypty testowe / diagnostyczne (jednorazowe)
+# --- Skrypty diagnostyczne i pliki tymczasowe (jednorazowe testy) ---
 debug_*.py
 test_*.py
 auto_test_*.py
 *.bak
 debug_log.txt
 
-# Dane użytkownika (generowane automatycznie przy pracy z programem)
-audio_library.json
+# --- Dane użytkownika (generowane w czasie pracy programu) ---
+# Playlisty (playlists.json leży w katalogu programu!)
 playlists.json
+# Lista zaimportowanych folderów (stara lokalizacja w katalogu programu)
 imported_folders.json
+# Ustawienia, cache i logi
 settings.json
 .cache/
 logs/
 *.log
+# Eksporty playlist
+*.m3u
+*.m3u8
 
-# Pliki audio (biblioteka i pliki testowe)
+# --- Pliki audio (biblioteka użytkownika i pliki testowe) ---
 PLIKI AUDIO/
 test*.wav
 test*.mp3
 
-# Zewnętrzny SDK Pro Tools (duże pliki, nie nasz kod)
+# --- Zewnętrzny SDK Pro Tools (duże pliki, licencja Avid) ---
 PTSL_SDK_CPP*/
 
-# Pliki tymczasowe
+# --- Pliki tymczasowe ---
 *.tmp
 *.temp
